@@ -1,0 +1,7 @@
+Component,Setting
+STFT window length,32 ms
+STFT hop length,10 ms
+Look-ahead,20 ms (max)
+Smoothing factor alpha,0.96
+Processing mode,causal / streaming
+Sampling rate,"8 kHz input, 16 kHz internal"

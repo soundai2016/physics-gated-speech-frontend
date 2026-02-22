@@ -1,0 +1,3 @@
+Benchmark,Language,Decoding
+FLEURS (test),English/Mandarin,streaming CTC (greedy)
+AISHELL-1 (test),Mandarin,streaming CTC (greedy)

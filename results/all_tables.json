@@ -1,0 +1,343 @@
+{
+    "Table_1_Streaming_Configuration": [
+        {
+            "Component": "STFT window length",
+            "Setting": "32 ms"
+        },
+        {
+            "Component": "STFT hop length",
+            "Setting": "10 ms"
+        },
+        {
+            "Component": "Look-ahead",
+            "Setting": "20 ms (max)"
+        },
+        {
+            "Component": "Smoothing factor alpha",
+            "Setting": "0.96"
+        },
+        {
+            "Component": "Processing mode",
+            "Setting": "causal / streaming"
+        },
+        {
+            "Component": "Sampling rate",
+            "Setting": "8 kHz input, 16 kHz internal"
+        }
+    ],
+    "Table_2_Emotion_Prototypes": [
+        {
+            "Emotion": "Happiness",
+            "Valence": 0.8,
+            "Arousal": 0.5,
+            "Dominance": 0.5
+        },
+        {
+            "Emotion": "Anger",
+            "Valence": -0.7,
+            "Arousal": 0.6,
+            "Dominance": 0.2
+        },
+        {
+            "Emotion": "Fear",
+            "Valence": -0.8,
+            "Arousal": 0.6,
+            "Dominance": -0.4
+        },
+        {
+            "Emotion": "Sadness",
+            "Valence": -0.6,
+            "Arousal": -0.4,
+            "Dominance": -0.7
+        },
+        {
+            "Emotion": "Disgust",
+            "Valence": -0.9,
+            "Arousal": 0.5,
+            "Dominance": -0.4
+        },
+        {
+            "Emotion": "Surprise",
+            "Valence": 0.6,
+            "Arousal": 0.7,
+            "Dominance": 0.1
+        },
+        {
+            "Emotion": "Neutral",
+            "Valence": 0.0,
+            "Arousal": -0.6,
+            "Dominance": -0.2
+        }
+    ],
+    "Table_3_Model_Size": [
+        {
+            "Component": "Shared streaming backbone",
+            "Parameters (M)": "~30"
+        },
+        {
+            "Component": "Speech enhancement head",
+            "Parameters (M)": "~10"
+        },
+        {
+            "Component": "Speech recognition head",
+            "Parameters (M)": "~10"
+        },
+        {
+            "Component": "Total",
+            "Parameters (M)": "~52"
+        }
+    ],
+    "Table_4_Speech_Recognition_Setting": [
+        {
+            "Benchmark": "FLEURS (test)",
+            "Language": "English/Mandarin",
+            "Decoding": "streaming CTC (greedy)"
+        },
+        {
+            "Benchmark": "AISHELL-1 (test)",
+            "Language": "Mandarin",
+            "Decoding": "streaming CTC (greedy)"
+        }
+    ],
+    "Table_5_Corpus_Statistics": [
+        {
+            "Item": "Total calls analyzed",
+            "Value": 1774
+        },
+        {
+            "Item": "Total segments",
+            "Value": 1147137
+        },
+        {
+            "Item": "Presentation segments",
+            "Value": 458313
+        },
+        {
+            "Item": "Q&A segments",
+            "Value": 688824
+        }
+    ],
+    "Table_6_Enhancement_Metrics": [
+        {
+            "Noise": "Babble Noise",
+            "Method": "Proposed",
+            "SNR": -5,
+            "MOS_LQO": 2.43
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "Proposed",
+            "SNR": 0,
+            "MOS_LQO": 3.02
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "Proposed",
+            "SNR": 5,
+            "MOS_LQO": 3.55
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "Proposed",
+            "SNR": 10,
+            "MOS_LQO": 3.91
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "Proposed",
+            "SNR": 20,
+            "MOS_LQO": 4.29
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "Neural denoiser",
+            "SNR": 0,
+            "MOS_LQO": 1.42
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "Neural denoiser",
+            "SNR": 5,
+            "MOS_LQO": 1.8
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "Neural denoiser",
+            "SNR": 10,
+            "MOS_LQO": 2.2
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "Neural denoiser",
+            "SNR": 20,
+            "MOS_LQO": 2.8
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "MMSE estimator",
+            "SNR": 0,
+            "MOS_LQO": 1.35
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "MMSE estimator",
+            "SNR": 5,
+            "MOS_LQO": 1.5
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "MMSE estimator",
+            "SNR": 10,
+            "MOS_LQO": 1.7
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "MMSE estimator",
+            "SNR": 20,
+            "MOS_LQO": 2.41
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "No enhancement",
+            "SNR": 0,
+            "MOS_LQO": 1.35
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "No enhancement",
+            "SNR": 5,
+            "MOS_LQO": 1.45
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "No enhancement",
+            "SNR": 10,
+            "MOS_LQO": 1.6
+        },
+        {
+            "Noise": "Babble Noise",
+            "Method": "No enhancement",
+            "SNR": 20,
+            "MOS_LQO": 2.4
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Proposed",
+            "SNR": -5,
+            "MOS_LQO": 2.44
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Proposed",
+            "SNR": 0,
+            "MOS_LQO": 3.01
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Proposed",
+            "SNR": 5,
+            "MOS_LQO": 3.52
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Proposed",
+            "SNR": 10,
+            "MOS_LQO": 3.89
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Proposed",
+            "SNR": 20,
+            "MOS_LQO": 4.27
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Neural denoiser",
+            "SNR": 0,
+            "MOS_LQO": 1.6
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Neural denoiser",
+            "SNR": 5,
+            "MOS_LQO": 2.1
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Neural denoiser",
+            "SNR": 10,
+            "MOS_LQO": 2.5
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "Neural denoiser",
+            "SNR": 20,
+            "MOS_LQO": 3.4
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "MMSE estimator",
+            "SNR": 0,
+            "MOS_LQO": 1.5
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "MMSE estimator",
+            "SNR": 5,
+            "MOS_LQO": 1.8
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "MMSE estimator",
+            "SNR": 10,
+            "MOS_LQO": 2.09
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "MMSE estimator",
+            "SNR": 20,
+            "MOS_LQO": 2.9
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "No enhancement",
+            "SNR": 0,
+            "MOS_LQO": 1.3
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "No enhancement",
+            "SNR": 5,
+            "MOS_LQO": 1.6
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "No enhancement",
+            "SNR": 10,
+            "MOS_LQO": 1.9
+        },
+        {
+            "Noise": "Car Noise",
+            "Method": "No enhancement",
+            "SNR": 20,
+            "MOS_LQO": 2.6
+        }
+    ],
+    "Table_7_Affect_Reliability": [
+        {
+            "Subset": "All",
+            "Split_half_SBR": 0.9342117512602458,
+            "Bootstrap_std": 0.0138194994700139
+        },
+        {
+            "Subset": "Presentation",
+            "Split_half_SBR": 0.8415386952605732,
+            "Bootstrap_std": 0.0217488750606549
+        },
+        {
+            "Subset": "Q&a",
+            "Split_half_SBR": 0.8955738580364475,
+            "Bootstrap_std": 0.0176906612407442
+        }
+    ]
+}

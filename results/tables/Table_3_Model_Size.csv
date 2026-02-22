@@ -1,0 +1,5 @@
+Component,Parameters (M)
+Shared streaming backbone,~30
+Speech enhancement head,~10
+Speech recognition head,~10
+Total,~52
